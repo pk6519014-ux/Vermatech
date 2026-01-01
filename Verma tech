@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Verma Tech | Mobile Phone Repair in Panchkula</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body{margin:0;font-family:Arial;background:#f4f4f4}
+header{background:#0a74da;color:white;text-align:center;padding:20px}
+nav{background:#222;padding:10px;text-align:center}
+nav a{color:white;margin:10px;text-decoration:none;font-weight:bold}
+section{background:white;margin:15px;padding:20px;border-radius:8px}
+h2{color:#0a74da}
+.btn{background:#0a74da;color:white;padding:10px 15px;border:none;border-radius:5px;text-decoration:none}
+input,select,textarea{width:100%;padding:10px;margin:8px 0}
+footer{background:#222;color:white;text-align:center;padding:15px}
+.fixed-btn{
+ position:fixed;bottom:20px;right:20px;background:green;color:white;
+ padding:15px;border-radius:50%;text-decoration:none;font-size:20px
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Verma Tech</h1>
+<p>Mobile Phone Repair Service – Panchkula</p>
+<a href="tel:+918957362823" class="btn">📞 Call Now</a>
+</header>
+
+<nav>
+<a href="#services">Services</a>
+<a href="#prices">Prices</a>
+<a href="#book">Book Repair</a>
+<a href="#reviews">Reviews</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<section id="services">
+<h2>Our Services</h2>
+<ul>
+<li>Mobile Screen Replacement</li>
+<li>Battery Replacement</li>
+<li>Charging Port Repair</li>
+<li>Speaker / Mic Repair</li>
+<li>Software & Unlocking</li>
+</ul>
+</section>
+
+<section id="prices">
+<h2>Price List</h2>
+<ul>
+<li>Screen Replacement – ₹999+</li>
+<li>Battery Replacement – ₹699+</li>
+<li>Charging Port Repair – ₹499+</li>
+<li>Software Fix – ₹299+</li>
+</ul>
+</section>
+
+<section id="book">
+<h2>Book Mobile Repair</h2>
+<form onsubmit="sendWhatsApp(); return false;">
+<input type="text" id="name" placeholder="Your Name" required>
+<input type="tel" id="phone" placeholder="Mobile Number" required>
+<select id="issue">
+<option>Screen Damage</option>
+<option>Battery Issue</option>
+<option>Charging Problem</option>
+<option>Software Issue</option>
+</select>
+<textarea id="msg" placeholder="Additional Message"></textarea>
+<button class="btn">Submit Booking</button>
+</form>
+</section>
+
+<section id="reviews">
+<h2>Customer Reviews</h2>
+<p>⭐⭐⭐⭐⭐ Fast and reliable service</p>
+<p>⭐⭐⭐⭐⭐ Best mobile repair shop in Panchkula</p>
+</section>
+
+<section id="contact">
+<h2>Contact Verma Tech</h2>
+<p><strong>Phone:</strong> 8957362823</p>
+<p><strong>WhatsApp:</strong> 8957362823</p>
+<p><strong>City:</strong> Panchkula</p>
+
+<iframe 
+src="https://www.google.com/maps?q=Panchkula&output=embed"
+width="100%" height="250" style="border:0;"></iframe>
+</section>
+
+<a class="fixed-btn" href="https://wa.me/918957362823">💬</a>
+
+<footer>
+<p>© 2026 Verma Tech | Mobile Repair Panchkula</p>
+</footer>
+
+<script>
+function sendWhatsApp(){
+ let name=document.getElementById("name").value;
+ let phone=document.getElementById("phone").value;
+ let issue=document.getElementById("issue").value;
+ let msg=document.getElementById("msg").value;
+
+ let url="https://wa.me/918957362823?text="
+ +encodeURIComponent(
+ "New Repair Booking - Verma Tech"+
+ "\nName: "+name+
+ "\nPhone: "+phone+
+ "\nIssue: "+issue+
+ "\nMessage: "+msg);
+
+ window.open(url,"_blank");
+}
+</script>
+
+</body>
+</html>
